@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #111;
+  color: #f5e642;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 500px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 1.8rem;
+}
+
+.input-area {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: 2px solid #f5e642;
+  background-color: #222;
+  color: #fff;
+  font-size: 1rem;
+}
+
+input::placeholder {
+  color: #888;
+}
+
+button {
+  padding: 12px 20px;
+  background-color: #f5e642;
+  color: #111;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: #fff;
+}
+
+.perfil {
+  background-color: #222;
+  border: 1px solid #f5e642;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+}
+
+.perfil img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  border: 3px solid #f5e642;
+}
+
+.perfil h2 {
+  margin-bottom: 10px;
+}
+
+.perfil p {
+  color: #ccc;
+  margin-bottom: 10px;
+}
+
+.perfil a {
+  color: #f5e642;
+  font-weight: bold;
+}
